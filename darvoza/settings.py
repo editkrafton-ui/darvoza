@@ -46,7 +46,8 @@ MIDDLEWARE = [
     'django.middleware.clickjacking.XFrameOptionsMiddleware',
 ]
 
-ROOT_URLCONF = 'darvoza-1-uza6.urls'
+ROOT_URLCONF = 'darvoza.urls'
+WSGI_APPLICATION = 'darvoza.wsgi.application'
 
 TEMPLATES = [
     {
@@ -62,8 +63,8 @@ TEMPLATES = [
         },
     },
 ]
-
-WSGI_APPLICATION = 'darvoza-1-uza6.wsgi.application'
+#
+# WSGI_APPLICATION = 'darvoza-1-uza6.wsgi.application'
 
 # Ma'lumotlar bazasi
 DATABASES = {
