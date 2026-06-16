@@ -15,9 +15,10 @@ SECRET_KEY = 'django-insecure-e(65t)i#*wqb$dben1p8+u+c6r$y)g^vao3%r@50^$iphg69b$
 DEBUG = True
 
 ALLOWED_HOSTS = [
-    "https://darvoza-1-uza6.onrender.com",
+    "darvoza-1-uza6.onrender.com",
     "localhost",
-    "127.0.0.1",  # Mahalliy tekshirishlar oson bo'lishi uchun qo'shildi
+    "127.0.0.1",
+  # Mahalliy tekshirishlar oson bo'lishi uchun qo'shildi
 ]
 
 # Ilova ta'riflari
@@ -45,7 +46,7 @@ MIDDLEWARE = [
     'django.middleware.clickjacking.XFrameOptionsMiddleware',
 ]
 
-ROOT_URLCONF = 'darvoza.urls'
+ROOT_URLCONF = 'darvoza-1-uza6.urls'
 
 TEMPLATES = [
     {
@@ -62,7 +63,7 @@ TEMPLATES = [
     },
 ]
 
-WSGI_APPLICATION = 'darvoza.wsgi.application'
+WSGI_APPLICATION = 'darvoza-1-uza6.wsgi.application'
 
 # Ma'lumotlar bazasi
 DATABASES = {
